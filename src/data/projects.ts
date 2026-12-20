@@ -7,8 +7,8 @@ export const featuredProjects: Project[] = [
     subtitle: "Job Searching and Recruitment Platform",
     description:
       "A full-stack recruitment marketplace connecting job seekers and employers with role-based dashboards, smart filtering, and streamlined application tracking.",
-    image: "/projects/jobhub.svg",
-    imageAlt: "JobHub recruitment platform interface preview",
+    image: "/projects/jobhub.png",
+    imageAlt: "JobHub recruitment platform home page screenshot",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -23,8 +23,8 @@ export const featuredProjects: Project[] = [
       "Multi-criteria job search, category filtering, and saved listings",
       "Application status pipeline with resume submission tracking",
     ],
-    liveUrl: "https://jobhub-demo.vercel.app",
-    githubUrl: "https://github.com/mosammotarifa",
+    liveUrl: "https://jobhub-frontend-1jf8.onrender.com",
+    githubUrl: "https://github.com/mosammotarifa/jobhub-frontend",
     status: "Featured",
   },
   {
@@ -33,8 +33,8 @@ export const featuredProjects: Project[] = [
     subtitle: "Multi-Vendor E-commerce Platform",
     description:
       "A scalable multi-vendor storefront supporting independent seller shops, cart and checkout orchestration, and integrated online payment processing.",
-    image: "/projects/shopforyou.svg",
-    imageAlt: "ShopForYou multi-vendor e-commerce platform preview",
+    image: "/projects/shopforyou.png",
+    imageAlt: "ShopForYou multi-vendor e-commerce home page screenshot",
     technologies: [
       "Next.js",
       "React",
@@ -49,8 +49,8 @@ export const featuredProjects: Project[] = [
       "Persistent shopping cart, order breakdown, and payment gateway flow",
       "Admin moderation dashboard for products, vendors, and orders",
     ],
-    liveUrl: "https://shopforyou-demo.vercel.app",
-    githubUrl: "https://github.com/mosammotarifa",
+    liveUrl: "https://shopforyou-frontend.onrender.com",
+    githubUrl: "https://github.com/mosammotarifa/shopforyou-frontend",
     status: "Featured",
   },
   {
@@ -75,8 +75,8 @@ export const featuredProjects: Project[] = [
       "Real-time order queue and preparation status updates",
       "Menu, combo deals, and branch order management panel",
     ],
-    liveUrl: "https://pizzahub-demo.vercel.app",
-    githubUrl: "https://github.com/mosammotarifa",
+    liveUrl: "https://pizzahub-frontend-vr6v.onrender.com",
+    githubUrl: "https://github.com/mosammotarifa/pizzahub-frontend",
     status: "Completed",
   },
   {
@@ -85,8 +85,8 @@ export const featuredProjects: Project[] = [
     subtitle: "Online Course Marketplace",
     description:
       "A modern e-learning marketplace where instructors publish structured video courses and students track lesson progress, enrollments, and milestones.",
-    image: "/projects/learning-platform.svg",
-    imageAlt: "Learning Platform online course marketplace preview",
+    image: "/projects/learning-platform.png",
+    imageAlt: "LearnHub online course marketplace home page screenshot",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -101,8 +101,8 @@ export const featuredProjects: Project[] = [
       "Instructor studio for organizing modules, lessons, and resources",
       "Student enrollment dashboard with lesson completion tracking",
     ],
-    liveUrl: "https://learning-platform-demo.vercel.app",
-    githubUrl: "https://github.com/mosammotarifa",
+    liveUrl: "https://learnhub-frontend-y206.onrender.com",
+    githubUrl: "https://github.com/mosammotarifa/learnhub-frontend",
     status: "Completed",
   },
   {
@@ -127,8 +127,8 @@ export const featuredProjects: Project[] = [
       "Tiered service packages and instant booking confirmation",
       "Branch staff console for daily bookings and status updates",
     ],
-    liveUrl: "https://car-wash-demo.vercel.app",
-    githubUrl: "https://github.com/mosammotarifa",
+    liveUrl: "https://carwash-client-58s1.onrender.com",
+    githubUrl: "https://github.com/mosammotarifa/carwash-client",
     status: "Completed",
   },
 ];

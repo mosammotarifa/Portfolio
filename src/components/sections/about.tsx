@@ -64,6 +64,24 @@ export function AboutSection() {
                   ))}
                 </div>
               </div>
+
+              {profileData.languages && profileData.languages.length > 0 ? (
+                <div className="border-t border-border pt-5">
+                  <h3 className="mb-3 font-mono text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                    Languages
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {profileData.languages.map((language) => (
+                      <span
+                        key={language}
+                        className="rounded-lg border border-border bg-surface-muted px-3 py-1.5 text-xs font-medium text-foreground"
+                      >
+                        {language}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
             </div>
           </Reveal>
 

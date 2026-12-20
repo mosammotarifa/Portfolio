@@ -5,6 +5,8 @@ import {
   Check,
   Copy,
   Mail,
+  MapPin,
+  Phone,
   Send,
 } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
@@ -122,6 +124,23 @@ export function ContactSection() {
                       </>
                     )}
                   </button>
+                </div>
+
+                {profileData.phone ? (
+                  <a
+                    href={`tel:${profileData.phone.replace(/\s+/g, "")}`}
+                    className="flex items-center gap-3 rounded-xl border border-border bg-surface-muted px-4 py-3 text-sm text-foreground transition-colors hover:border-accent/60"
+                  >
+                    <Phone className="h-4 w-4 shrink-0 text-accent" />
+                    <span className="font-mono text-xs sm:text-sm">
+                      {profileData.phone}
+                    </span>
+                  </a>
+                ) : null}
+
+                <div className="flex items-center gap-3 rounded-xl border border-border bg-surface-muted px-4 py-3 text-sm text-muted-foreground">
+                  <MapPin className="h-4 w-4 shrink-0 text-accent" />
+                  <span>{profileData.location}</span>
                 </div>
               </div>
 

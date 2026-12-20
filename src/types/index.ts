@@ -40,6 +40,16 @@ export interface EducationItem {
   highlights: string[];
 }
 
+export interface ExperienceItem {
+  id: string;
+  role: string;
+  company: string;
+  location: string;
+  period: string;
+  description?: string;
+  highlights: string[];
+}
+
 export interface ProfileData {
   name: string;
   shortName: string;
@@ -49,9 +59,11 @@ export interface ProfileData {
   availability: string;
   location: string;
   email: string;
+  phone?: string;
   avatar: string;
   resumeUrl: string;
   resumeFileName: string;
+  languages?: string[];
   about: {
     intro: string;
     journey: string;
@@ -59,5 +71,6 @@ export interface ProfileData {
     interests: string[];
   };
   socials: SocialLink[];
+  experience: ExperienceItem[];
   education: EducationItem[];
 }

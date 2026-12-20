@@ -21,7 +21,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Backend",
     description:
       "Designing structured REST APIs, authentication flows, and server-side business logic.",
-    skills: ["Node.js", "Express.js", "REST APIs", "Better Auth"],
+    skills: ["Node.js", "Express.js", "REST APIs", "Better Auth", "Zod"],
   },
   {
     id: "database",
@@ -35,7 +35,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Tools",
     description:
       "Daily workflow essentials for version control, API verification, and productive engineering.",
-    skills: ["Git", "GitHub", "Postman", "VS Code"],
+    skills: ["Git", "GitHub", "Postman", "VS Code", "MongoDB Compass", "npm"],
   },
   {
     id: "other",
