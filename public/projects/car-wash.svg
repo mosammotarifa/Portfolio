@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" rx="20" fill="#091521"/>
+  <rect x="24" y="24" width="752" height="52" rx="12" fill="#0E2235" stroke="#193A57"/>
+  <circle cx="52" cy="50" r="10" fill="#06B6D4"/>
+  <rect x="74" y="44" width="128" height="12" rx="6" fill="#ECFEFF"/>
+  <rect x="646" y="38" width="108" height="24" rx="10" fill="#06B6D4"/>
+  <rect x="24" y="96" width="240" height="380" rx="16" fill="#0E2235" stroke="#193A57"/>
+  <rect x="44" y="120" width="120" height="14" rx="6" fill="#F8FAFC"/>
+  <rect x="44" y="152" width="200" height="64" rx="12" fill="#083344" stroke="#06B6D4"/>
+  <rect x="44" y="228" width="200" height="64" rx="12" fill="#132D46"/>
+  <rect x="44" y="304" width="200" height="64" rx="12" fill="#132D46"/>
+  <rect x="44" y="380" width="200" height="64" rx="12" fill="#132D46"/>
+  <rect x="284" y="96" width="492" height="184" rx="16" fill="#0E2235" stroke="#193A57"/>
+  <rect x="308" y="120" width="170" height="14" rx="6" fill="#F8FAFC"/>
+  <rect x="308" y="154" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="422" y="154" width="102" height="44" rx="10" fill="#06B6D4" fill-opacity="0.22" stroke="#06B6D4"/>
+  <rect x="536" y="154" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="650" y="154" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="308" y="212" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="422" y="212" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="536" y="212" width="102" height="44" rx="10" fill="#10B981" fill-opacity="0.2" stroke="#10B981"/>
+  <rect x="650" y="212" width="102" height="44" rx="10" fill="#132D46"/>
+  <rect x="284" y="300" width="492" height="176" rx="16" fill="#0E2235" stroke="#193A57"/>
+  <rect x="308" y="324" width="144" height="14" rx="6" fill="#F8FAFC"/>
+  <rect x="308" y="356" width="140" height="96" rx="12" fill="#132D46"/>
+  <rect x="460" y="356" width="140" height="96" rx="12" fill="#083344" stroke="#06B6D4"/>
+  <rect x="612" y="356" width="140" height="96" rx="12" fill="#132D46"/>
+</svg>
