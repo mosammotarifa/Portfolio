@@ -5,33 +5,41 @@
 :root {
   --background: #f8fafc;
   --foreground: #0f172a;
-  --surface: #ffffff;
+  --surface: rgba(255, 255, 255, 0.85);
+  --surface-solid: #ffffff;
   --surface-muted: #f1f5f9;
   --border: #e2e8f0;
   --muted-foreground: #475569;
   --accent: #0284c7;
+  --accent-secondary: #6366f1;
   --accent-soft: rgba(2, 132, 199, 0.12);
+  --grid-line: rgba(15, 23, 42, 0.045);
 }
 
 .dark {
-  --background: #060913;
+  --background: #050814;
   --foreground: #f1f5f9;
-  --surface: #0d1323;
-  --surface-muted: #131c31;
-  --border: #1e293b;
+  --surface: rgba(13, 19, 36, 0.78);
+  --surface-solid: #0d1324;
+  --surface-muted: #131c33;
+  --border: rgba(148, 163, 184, 0.16);
   --muted-foreground: #94a3b8;
   --accent: #38bdf8;
+  --accent-secondary: #818cf8;
   --accent-soft: rgba(56, 189, 248, 0.14);
+  --grid-line: rgba(148, 163, 184, 0.06);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-surface: var(--surface);
+  --color-surface-solid: var(--surface-solid);
   --color-surface-muted: var(--surface-muted);
   --color-border: var(--border);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
+  --color-accent-secondary: var(--accent-secondary);
   --color-accent-soft: var(--accent-soft);
   --font-sans: var(--font-plus-jakarta);
   --font-heading: var(--font-space-grotesk);
@@ -46,6 +54,7 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
   transition:
     background-color 200ms ease,
     color 200ms ease;
@@ -60,4 +69,11 @@ h3 {
 ::selection {
   background-color: var(--accent-soft);
   color: var(--foreground);
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 44px 44px;
 }

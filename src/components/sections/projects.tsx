@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { CheckCircle2, ExternalLink } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowUpRight, CheckCircle2, Globe } from "lucide-react";
 import { GitHubIcon } from "@/components/ui/brand-icons";
 import { featuredProjects } from "@/data/projects";
 import { Reveal } from "@/components/ui/reveal";
@@ -13,6 +14,7 @@ const filterOptions = [
   "Next.js",
   "MongoDB",
   "Express.js",
+  "Stripe",
   "TypeScript",
 ] as const;
 
@@ -44,7 +46,7 @@ export function ProjectsSection() {
             <div
               role="group"
               aria-label="Filter projects by technology"
-              className="flex flex-wrap gap-2"
+              className="flex flex-wrap gap-1.5 rounded-2xl border border-border bg-surface p-1.5 backdrop-blur-md"
             >
               {filterOptions.map((option) => {
                 const active = activeFilter === option;
@@ -54,12 +56,23 @@ export function ProjectsSection() {
                     type="button"
                     onClick={() => setActiveFilter(option)}
                     aria-pressed={active}
-                    className={`rounded-lg px-3.5 py-1.5 text-xs font-medium transition-colors ${
+                    className={`relative rounded-xl px-3.5 py-1.5 text-xs font-medium transition-colors ${
                       active
-                        ? "bg-accent text-slate-950"
-                        : "border border-border bg-surface text-muted-foreground hover:border-accent/50 hover:text-foreground"
+                        ? "text-slate-950"
+                        : "text-muted-foreground hover:text-foreground"
                     }`}
                   >
+                    {active ? (
+                      <motion.span
+                        layoutId="project-filter-pill"
+                        transition={{
+                          type: "spring",
+                          stiffness: 380,
+                          damping: 30,
+                        }}
+                        className="absolute inset-0 -z-10 rounded-xl bg-gradient-to-r from-accent to-accent-secondary"
+                      />
+                    ) : null}
                     {option}
                   </button>
                 );
@@ -69,110 +82,131 @@ export function ProjectsSection() {
         </div>
 
         <div className="grid gap-7 md:grid-cols-2">
-          {visibleProjects.map((project, index) => (
-            <Reveal
-              key={project.id}
-              delay={0.05 * index}
-              className={
-                index === 0 && visibleProjects.length % 2 === 1
-                  ? "md:col-span-2"
-                  : undefined
-              }
-            >
-              <article
-                className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface transition-all duration-300 hover:border-accent/50 hover:shadow-xl hover:shadow-black/10 ${
-                  index === 0 && visibleProjects.length % 2 === 1
-                    ? "lg:grid lg:grid-cols-[1.05fr_0.95fr]"
-                    : ""
-                }`}
+          {visibleProjects.map((project, index) => {
+            const isHeroCard =
+              index === 0 && visibleProjects.length % 2 === 1;
+            const domainLabel = project.liveUrl.replace(/^https?:\/\//, "");
+
+            return (
+              <Reveal
+                key={project.id}
+                delay={0.05 * index}
+                className={isHeroCard ? "md:col-span-2" : undefined}
               >
-                <div
-                  className={`relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-surface-muted ${
-                    index === 0 && visibleProjects.length % 2 === 1
-                      ? "lg:h-full lg:border-b-0 lg:border-r"
-                      : ""
+                <article
+                  className={`group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-surface backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-2xl hover:shadow-accent/10 ${
+                    isHeroCard ? "lg:grid lg:grid-cols-[1.1fr_0.9fr]" : ""
                   }`}
                 >
-                  <Image
-                    src={project.image}
-                    alt={project.imageAlt}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                  <span className="absolute bottom-3 right-3 rounded-full border border-white/15 bg-slate-950/75 px-2.5 py-1 font-mono text-[11px] font-medium text-sky-300 backdrop-blur-md">
-                    {project.status}
-                  </span>
-                </div>
+                  {/* Browser-chrome showcase frame */}
+                  <div
+                    className={`flex flex-col border-b border-border bg-surface-muted/70 ${
+                      isHeroCard ? "lg:border-b-0 lg:border-r" : ""
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-3 border-b border-border/80 px-4 py-2.5">
+                      <div className="flex items-center gap-1.5">
+                        <span className="h-2.5 w-2.5 rounded-full bg-rose-400/80" />
+                        <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
+                        <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
+                      </div>
+                      <div className="flex min-w-0 max-w-[230px] items-center gap-1.5 rounded-lg border border-border/80 bg-background/70 px-2.5 py-1 font-mono text-[10px] text-muted-foreground">
+                        <Globe className="h-3 w-3 shrink-0 text-accent" />
+                        <span className="truncate">{domainLabel}</span>
+                      </div>
+                      <span className="rounded-full border border-accent/30 bg-accent-soft px-2.5 py-0.5 font-mono text-[10px] font-semibold text-accent">
+                        {project.status}
+                      </span>
+                    </div>
 
-                <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
-                  <div className="space-y-4">
-                    <div>
-                      <h3 className="text-xl font-bold tracking-tight text-foreground">
-                        {project.title}
-                      </h3>
-                      <p className="mt-0.5 text-sm font-medium text-accent">
-                        {project.subtitle}
+                    <div
+                      className={`relative aspect-[16/10] w-full overflow-hidden bg-surface-muted ${
+                        isHeroCard ? "lg:flex-1" : ""
+                      }`}
+                    >
+                      <Image
+                        src={project.image}
+                        alt={project.imageAlt}
+                        fill
+                        sizes={
+                          isHeroCard
+                            ? "(max-width: 1024px) 100vw, 55vw"
+                            : "(max-width: 768px) 100vw, 50vw"
+                        }
+                        className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="flex flex-1 flex-col justify-between p-6 sm:p-7">
+                    <div className="space-y-4">
+                      <div>
+                        <h3 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+                          {project.title}
+                        </h3>
+                        <p className="mt-0.5 text-sm font-medium text-accent">
+                          {project.subtitle}
+                        </p>
+                      </div>
+
+                      <p className="text-sm leading-relaxed text-muted-foreground">
+                        {project.description}
                       </p>
-                    </div>
 
-                    <p className="text-sm leading-relaxed text-muted-foreground">
-                      {project.description}
-                    </p>
+                      <div className="space-y-2 rounded-2xl border border-border/70 bg-surface-muted/50 p-4">
+                        <h4 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                          Key Features
+                        </h4>
+                        <ul className="space-y-1.5">
+                          {project.features.map((feature) => (
+                            <li
+                              key={feature}
+                              className="flex items-start gap-2 text-xs leading-relaxed text-foreground/90 sm:text-sm"
+                            >
+                              <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" />
+                              <span>{feature}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
 
-                    <div className="space-y-2">
-                      <h4 className="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
-                        Key Features
-                      </h4>
-                      <ul className="space-y-1.5">
-                        {project.features.map((feature) => (
-                          <li
-                            key={feature}
-                            className="flex items-start gap-2 text-xs leading-relaxed text-foreground/90 sm:text-sm"
+                      <div className="flex flex-wrap gap-1.5 pt-1">
+                        {project.technologies.map((tech) => (
+                          <span
+                            key={tech}
+                            className="rounded-lg border border-border bg-surface-muted/80 px-2.5 py-1 font-mono text-[11px] text-muted-foreground"
                           >
-                            <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-accent" />
-                            <span>{feature}</span>
-                          </li>
+                            {tech}
+                          </span>
                         ))}
-                      </ul>
+                      </div>
                     </div>
 
-                    <div className="flex flex-wrap gap-1.5 pt-1">
-                      {project.technologies.map((tech) => (
-                        <span
-                          key={tech}
-                          className="rounded-md border border-border bg-surface-muted px-2 py-0.5 font-mono text-[11px] text-muted-foreground"
-                        >
-                          {tech}
-                        </span>
-                      ))}
+                    <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-border/70 pt-5">
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-accent to-accent-secondary px-4 py-2 text-xs font-semibold text-slate-950 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md hover:shadow-accent/20"
+                      >
+                        <span>Live Demo</span>
+                        <ArrowUpRight className="h-3.5 w-3.5" />
+                      </a>
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground transition-colors hover:border-accent/60 hover:text-accent"
+                      >
+                        <GitHubIcon className="h-3.5 w-3.5" />
+                        <span>GitHub Repo</span>
+                      </a>
                     </div>
                   </div>
-
-                  <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-border/70 pt-5">
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-lg bg-foreground px-3.5 py-2 text-xs font-semibold text-background transition-opacity hover:opacity-90"
-                    >
-                      <ExternalLink className="h-3.5 w-3.5" />
-                      <span>Live Demo</span>
-                    </a>
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-background px-3.5 py-2 text-xs font-semibold text-foreground transition-colors hover:border-accent/60 hover:text-accent"
-                    >
-                      <GitHubIcon className="h-3.5 w-3.5" />
-                      <span>GitHub Repo</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </Reveal>
-          ))}
+                </article>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>

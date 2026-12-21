@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import {
+  ArrowUpRight,
   Check,
   Copy,
   Mail,
@@ -82,11 +83,21 @@ export function ContactSection() {
           />
         </Reveal>
 
-        <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div className="grid gap-8 lg:grid-cols-[0.92fr_1.08fr]">
           <Reveal delay={0.05}>
-            <div className="flex h-full flex-col justify-between gap-6 rounded-2xl border border-border bg-surface p-6 sm:p-8">
+            <div className="relative flex h-full flex-col justify-between gap-6 overflow-hidden rounded-3xl border border-border bg-surface p-6 backdrop-blur-xl sm:p-8">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -left-20 -top-20 h-48 w-48 rounded-full bg-accent/10 blur-3xl"
+              />
+
               <div className="space-y-4">
-                <h3 className="text-lg font-semibold text-foreground">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-500 dark:text-emerald-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                  <span>{profileData.availability}</span>
+                </div>
+
+                <h3 className="text-xl font-bold text-foreground">
                   Direct Channels
                 </h3>
                 <p className="text-sm leading-relaxed text-muted-foreground">
@@ -94,9 +105,9 @@ export function ContactSection() {
                   LinkedIn, or copy my email below.
                 </p>
 
-                <div className="flex items-center justify-between gap-3 rounded-xl border border-border bg-surface-muted px-4 py-3">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-surface-muted/80 px-4 py-3.5">
                   <div className="min-w-0">
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-muted-foreground">
                       Email Address
                     </p>
                     <a
@@ -110,7 +121,7 @@ export function ContactSection() {
                     type="button"
                     onClick={handleCopyEmail}
                     aria-label="Copy email address"
-                    className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-accent/60 hover:text-accent"
+                    className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-border bg-surface px-3 py-1.5 text-xs font-medium text-foreground transition-colors hover:border-accent/60 hover:text-accent"
                   >
                     {copied ? (
                       <>
@@ -126,25 +137,27 @@ export function ContactSection() {
                   </button>
                 </div>
 
-                {profileData.phone ? (
-                  <a
-                    href={`tel:${profileData.phone.replace(/\s+/g, "")}`}
-                    className="flex items-center gap-3 rounded-xl border border-border bg-surface-muted px-4 py-3 text-sm text-foreground transition-colors hover:border-accent/60"
-                  >
-                    <Phone className="h-4 w-4 shrink-0 text-accent" />
-                    <span className="font-mono text-xs sm:text-sm">
-                      {profileData.phone}
-                    </span>
-                  </a>
-                ) : null}
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+                  {profileData.phone ? (
+                    <a
+                      href={`tel:${profileData.phone.replace(/\s+/g, "")}`}
+                      className="flex items-center gap-3 rounded-2xl border border-border bg-surface-muted/75 px-4 py-3 text-sm text-foreground transition-colors hover:border-accent/60"
+                    >
+                      <Phone className="h-4 w-4 shrink-0 text-accent" />
+                      <span className="font-mono text-xs sm:text-sm">
+                        {profileData.phone}
+                      </span>
+                    </a>
+                  ) : null}
 
-                <div className="flex items-center gap-3 rounded-xl border border-border bg-surface-muted px-4 py-3 text-sm text-muted-foreground">
-                  <MapPin className="h-4 w-4 shrink-0 text-accent" />
-                  <span>{profileData.location}</span>
+                  <div className="flex items-center gap-3 rounded-2xl border border-border bg-surface-muted/75 px-4 py-3 text-sm text-muted-foreground">
+                    <MapPin className="h-4 w-4 shrink-0 text-accent" />
+                    <span>{profileData.location}</span>
+                  </div>
                 </div>
               </div>
 
-              <div className="space-y-3">
+              <div className="space-y-2.5 border-t border-border/70 pt-5">
                 {profileData.socials.map((social) => {
                   const Icon = socialIcons[social.name];
                   const isExternal = social.href.startsWith("http");
@@ -154,14 +167,15 @@ export function ContactSection() {
                       href={social.href}
                       target={isExternal ? "_blank" : undefined}
                       rel={isExternal ? "noopener noreferrer" : undefined}
-                      className="flex items-center justify-between rounded-xl border border-border bg-background px-4 py-3 text-sm transition-colors hover:border-accent/60"
+                      className="group flex items-center justify-between rounded-2xl border border-border bg-background/70 px-4 py-3 text-sm transition-all hover:border-accent/60 hover:bg-surface-muted/60"
                     >
                       <span className="inline-flex items-center gap-3 font-medium text-foreground">
                         <Icon className="h-4 w-4 text-accent" />
                         {social.name}
                       </span>
-                      <span className="font-mono text-xs text-muted-foreground">
-                        {social.handle}
+                      <span className="inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground group-hover:text-accent">
+                        <span>{social.handle}</span>
+                        <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                       </span>
                     </a>
                   );
@@ -174,13 +188,26 @@ export function ContactSection() {
             <form
               onSubmit={handleSubmit}
               noValidate
-              className="space-y-5 rounded-2xl border border-border bg-surface p-6 sm:p-8"
+              className="space-y-5 rounded-3xl border border-border bg-surface p-6 backdrop-blur-xl sm:p-8"
             >
+              <div className="border-b border-border/70 pb-4">
+                <h3 className="text-xl font-bold text-foreground">
+                  Send a Message
+                </h3>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Fill out the form below to open a pre-filled email draft to{" "}
+                  <span className="font-mono text-xs text-foreground">
+                    {profileData.email}
+                  </span>
+                  .
+                </p>
+              </div>
+
               <div className="grid gap-5 sm:grid-cols-2">
                 <div className="space-y-2">
                   <label
                     htmlFor="contact-name"
-                    className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+                    className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
                   >
                     Your Name
                   </label>
@@ -194,14 +221,14 @@ export function ContactSection() {
                       setForm((prev) => ({ ...prev, name: event.target.value }))
                     }
                     placeholder="Alex Rahman"
-                    className="w-full rounded-xl border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-accent focus:outline-none"
+                    className="w-full rounded-xl border border-border bg-background/80 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                   />
                 </div>
 
                 <div className="space-y-2">
                   <label
                     htmlFor="contact-email"
-                    className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+                    className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
                   >
                     Your Email
                   </label>
@@ -218,7 +245,7 @@ export function ContactSection() {
                       }))
                     }
                     placeholder="alex@company.com"
-                    className="w-full rounded-xl border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-accent focus:outline-none"
+                    className="w-full rounded-xl border border-border bg-background/80 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                   />
                 </div>
               </div>
@@ -226,7 +253,7 @@ export function ContactSection() {
               <div className="space-y-2">
                 <label
                   htmlFor="contact-subject"
-                  className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+                  className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
                 >
                   Subject
                 </label>
@@ -242,14 +269,14 @@ export function ContactSection() {
                     }))
                   }
                   placeholder="Internship Opportunity / Project Collaboration"
-                  className="w-full rounded-xl border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-accent focus:outline-none"
+                  className="w-full rounded-xl border border-border bg-background/80 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                 />
               </div>
 
               <div className="space-y-2">
                 <label
                   htmlFor="contact-message"
-                  className="block text-xs font-semibold uppercase tracking-wider text-muted-foreground"
+                  className="block font-mono text-[11px] font-semibold uppercase tracking-wider text-muted-foreground"
                 >
                   Message
                 </label>
@@ -266,14 +293,14 @@ export function ContactSection() {
                     }))
                   }
                   placeholder="Tell me about the role, team, or project you have in mind..."
-                  className="w-full resize-none rounded-xl border border-border bg-background px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 focus:border-accent focus:outline-none"
+                  className="w-full resize-none rounded-xl border border-border bg-background/80 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground/60 transition-colors focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20"
                 />
               </div>
 
               {error ? (
                 <p
                   role="alert"
-                  className="rounded-lg border border-rose-500/30 bg-rose-500/10 px-3.5 py-2 text-xs font-medium text-rose-400"
+                  className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-4 py-2.5 text-xs font-medium text-rose-400"
                 >
                   {error}
                 </p>
@@ -282,7 +309,7 @@ export function ContactSection() {
               {submitted ? (
                 <p
                   role="status"
-                  className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-2 text-xs font-medium text-emerald-400"
+                  className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-2.5 text-xs font-medium text-emerald-400"
                 >
                   Your email client has been opened with your message. Looking
                   forward to connecting!
@@ -291,7 +318,7 @@ export function ContactSection() {
 
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-semibold text-slate-950 transition-transform hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:w-auto"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-secondary px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-accent/20 transition-all hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:w-auto"
               >
                 <Send className="h-4 w-4" />
                 <span>Send Message</span>
