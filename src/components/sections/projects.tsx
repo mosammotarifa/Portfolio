@@ -86,7 +86,13 @@ export function ProjectsSection() {
                     : ""
                 }`}
               >
-                <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-surface-muted lg:h-full lg:border-b-0 lg:border-r">
+                <div
+                  className={`relative aspect-[16/10] w-full overflow-hidden border-b border-border bg-surface-muted ${
+                    index === 0 && visibleProjects.length % 2 === 1
+                      ? "lg:h-full lg:border-b-0 lg:border-r"
+                      : ""
+                  }`}
+                >
                   <Image
                     src={project.image}
                     alt={project.imageAlt}
