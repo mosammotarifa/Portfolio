@@ -10,7 +10,7 @@ import {
   Phone,
   Send,
 } from "lucide-react";
-import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
+import { GitHubIcon } from "@/components/ui/brand-icons";
 import { profileData } from "@/data/profile";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -31,7 +31,6 @@ const initialForm: FormState = {
 
 const socialIcons = {
   GitHub: GitHubIcon,
-  LinkedIn: LinkedInIcon,
   Email: Mail,
 } as const;
 
@@ -101,8 +100,8 @@ export function ContactSection() {
                   Direct Channels
                 </h3>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Prefer email or social profiles? Connect directly via GitHub,
-                  LinkedIn, or copy my email below.
+                  Prefer email or GitHub? Connect directly via GitHub or copy
+                  my email below.
                 </p>
 
                 <div className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-surface-muted/80 px-4 py-3.5">

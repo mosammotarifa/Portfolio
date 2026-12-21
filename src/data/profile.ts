@@ -38,11 +38,6 @@ export const profileData: ProfileData = {
       handle: "@mosammotarifa",
     },
     {
-      name: "LinkedIn",
-      href: "https://linkedin.com/in/mosammotarifa",
-      handle: "in/mosammotarifa",
-    },
-    {
       name: "Email",
       href: "mailto:mosammotarifa2@gmail.com",
       handle: "mosammotarifa2@gmail.com",

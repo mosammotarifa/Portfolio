@@ -1,11 +1,10 @@
 import { ArrowUp, Download, Mail } from "lucide-react";
-import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
+import { GitHubIcon } from "@/components/ui/brand-icons";
 import { navigationItems } from "@/data/navigation";
 import { profileData } from "@/data/profile";
 
 const socialIcons = {
   GitHub: GitHubIcon,
-  LinkedIn: LinkedInIcon,
   Email: Mail,
 } as const;
 

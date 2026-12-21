@@ -4,7 +4,7 @@ export interface NavItem {
 }
 
 export interface SocialLink {
-  name: "GitHub" | "LinkedIn" | "Email";
+  name: "GitHub" | "Email";
   href: string;
   handle: string;
 }
