@@ -24,7 +24,8 @@ export const featuredProjects: Project[] = [
       "Application status pipeline with resume submission tracking",
     ],
     liveUrl: "https://jobhub-frontend-1jf8.onrender.com",
-    githubUrl: "https://github.com/mosammotarifa/jobhub-frontend",
+    githubFrontendUrl: "https://github.com/mosammotarifa/jobhub-frontend",
+    githubBackendUrl: "https://github.com/mosammotarifa/jobhub-backend",
     status: "Featured",
   },
   {
@@ -50,7 +51,8 @@ export const featuredProjects: Project[] = [
       "Admin moderation dashboard for products, vendors, and orders",
     ],
     liveUrl: "https://shopforyou-frontend.onrender.com",
-    githubUrl: "https://github.com/mosammotarifa/shopforyou-frontend",
+    githubFrontendUrl: "https://github.com/mosammotarifa/shopforyou-frontend",
+    githubBackendUrl: "https://github.com/mosammotarifa/shopforyou-backend",
     status: "Featured",
   },
   {
@@ -77,7 +79,8 @@ export const featuredProjects: Project[] = [
       "Live order tracking from oven prep to doorstep plus partner kitchen portal",
     ],
     liveUrl: "https://pizzahub-frontend-vr6v.onrender.com",
-    githubUrl: "https://github.com/mosammotarifa/pizzahub-frontend",
+    githubFrontendUrl: "https://github.com/mosammotarifa/pizzahub-frontend",
+    githubBackendUrl: "https://github.com/mosammotarifa/pizzahub-backend",
     status: "Completed",
   },
   {
@@ -103,7 +106,8 @@ export const featuredProjects: Project[] = [
       "Student enrollment dashboard with lesson completion tracking",
     ],
     liveUrl: "https://learnhub-frontend-y206.onrender.com",
-    githubUrl: "https://github.com/mosammotarifa/learnhub-frontend",
+    githubFrontendUrl: "https://github.com/mosammotarifa/learnhub-frontend",
+    githubBackendUrl: "https://github.com/mosammotarifa/learnhub-Backend",
     status: "Completed",
   },
   {
@@ -129,7 +133,8 @@ export const featuredProjects: Project[] = [
       "Secure online checkout and verified booking confirmation via Stripe",
     ],
     liveUrl: "https://carwash-client-58s1.onrender.com",
-    githubUrl: "https://github.com/mosammotarifa/carwash-client",
+    githubFrontendUrl: "https://github.com/mosammotarifa/carwash-client",
+    githubBackendUrl: "https://github.com/mosammotarifa/carwash-server",
     status: "Completed",
   },
 ];

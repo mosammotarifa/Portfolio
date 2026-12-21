@@ -182,7 +182,7 @@ export function ProjectsSection() {
                       </div>
                     </div>
 
-                    <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-border/70 pt-5">
+                    <div className="mt-6 flex flex-wrap items-center gap-2.5 border-t border-border/70 pt-5">
                       <a
                         href={project.liveUrl}
                         target="_blank"
@@ -193,13 +193,24 @@ export function ProjectsSection() {
                         <ArrowUpRight className="h-3.5 w-3.5" />
                       </a>
                       <a
-                        href={project.githubUrl}
+                        href={project.githubFrontendUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground transition-colors hover:border-accent/60 hover:text-accent"
+                        aria-label={`${project.title} frontend GitHub repository`}
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-3.5 py-2 text-xs font-semibold text-foreground transition-colors hover:border-accent/60 hover:text-accent"
                       >
                         <GitHubIcon className="h-3.5 w-3.5" />
-                        <span>GitHub Repo</span>
+                        <span>Frontend</span>
+                      </a>
+                      <a
+                        href={project.githubBackendUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${project.title} backend GitHub repository`}
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-3.5 py-2 text-xs font-semibold text-foreground transition-colors hover:border-accent/60 hover:text-accent"
+                      >
+                        <GitHubIcon className="h-3.5 w-3.5" />
+                        <span>Backend</span>
                       </a>
                     </div>
                   </div>

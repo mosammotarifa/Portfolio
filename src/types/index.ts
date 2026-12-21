@@ -26,7 +26,8 @@ export interface Project {
   technologies: string[];
   features: string[];
   liveUrl: string;
-  githubUrl: string;
+  githubFrontendUrl: string;
+  githubBackendUrl: string;
   status: "Completed" | "Featured" | "In Progress";
 }
 
