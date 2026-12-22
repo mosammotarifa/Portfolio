@@ -31,11 +31,11 @@ export function EducationSection() {
             />
           </Reveal>
 
-          <Reveal delay={0.05}>
+          <Reveal delay={0.05} className="w-full lg:w-auto">
             <div
               role="group"
               aria-label="Filter education and experience"
-              className="inline-flex rounded-2xl border border-border bg-surface p-1.5 backdrop-blur-md"
+              className="flex max-w-full rounded-2xl border border-border bg-surface p-1.5 backdrop-blur-md"
             >
               {(
                 [

@@ -111,7 +111,7 @@ export function ContactSection() {
                     </p>
                     <a
                       href={`mailto:${profileData.email}`}
-                      className="block truncate text-sm font-medium text-foreground hover:text-accent"
+                      className="block break-all text-sm font-medium text-foreground hover:text-accent sm:truncate sm:break-normal"
                     >
                       {profileData.email}
                     </a>
@@ -172,8 +172,8 @@ export function ContactSection() {
                         <Icon className="h-4 w-4 text-accent" />
                         {social.name}
                       </span>
-                      <span className="inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground group-hover:text-accent">
-                        <span>{social.handle}</span>
+                      <span className="inline-flex min-w-0 items-center gap-1.5 font-mono text-xs text-muted-foreground group-hover:text-accent">
+                        <span className="truncate">{social.handle}</span>
                         <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                       </span>
                     </a>

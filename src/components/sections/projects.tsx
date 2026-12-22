@@ -42,11 +42,11 @@ export function ProjectsSection() {
             />
           </Reveal>
 
-          <Reveal delay={0.05}>
+          <Reveal delay={0.05} className="w-full lg:w-auto">
             <div
               role="group"
               aria-label="Filter projects by technology"
-              className="flex flex-wrap gap-1.5 rounded-2xl border border-border bg-surface p-1.5 backdrop-blur-md"
+              className="flex max-w-full flex-wrap gap-1 rounded-2xl border border-border bg-surface p-1.5 backdrop-blur-md"
             >
               {filterOptions.map((option) => {
                 const active = activeFilter === option;
@@ -56,7 +56,7 @@ export function ProjectsSection() {
                     type="button"
                     onClick={() => setActiveFilter(option)}
                     aria-pressed={active}
-                    className={`relative rounded-xl px-3.5 py-1.5 text-xs font-medium transition-colors ${
+                    className={`relative rounded-xl px-2.5 py-1.5 text-xs font-medium transition-colors sm:px-3.5 ${
                       active
                         ? "text-slate-950"
                         : "text-muted-foreground hover:text-foreground"
@@ -104,13 +104,13 @@ export function ProjectsSection() {
                       isHeroCard ? "lg:border-b-0 lg:border-r" : ""
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-3 border-b border-border/80 px-4 py-2.5">
+                    <div className="flex items-center justify-between gap-2 border-b border-border/80 px-2.5 py-2.5 sm:gap-3 sm:px-4">
                       <div className="flex items-center gap-1.5">
                         <span className="h-2.5 w-2.5 rounded-full bg-rose-400/80" />
                         <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
                         <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                       </div>
-                      <div className="flex min-w-0 max-w-[230px] items-center gap-1.5 rounded-lg border border-border/80 bg-background/70 px-2.5 py-1 font-mono text-[10px] text-muted-foreground">
+                      <div className="flex min-w-0 flex-1 items-center gap-1.5 rounded-lg border border-border/80 bg-background/70 px-2 py-1 font-mono text-[10px] text-muted-foreground sm:max-w-[230px] sm:px-2.5">
                         <Globe className="h-3 w-3 shrink-0 text-accent" />
                         <span className="truncate">{domainLabel}</span>
                       </div>

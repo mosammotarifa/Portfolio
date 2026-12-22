@@ -48,6 +48,7 @@
 
 html {
   scroll-behavior: smooth;
+  min-width: 320px;
 }
 
 body {
@@ -55,9 +56,39 @@ body {
   color: var(--foreground);
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   overflow-x: hidden;
+  min-width: 320px;
   transition:
     background-color 200ms ease,
     color 200ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+@media (max-width: 639px) {
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: anywhere;
+  }
+
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+
+  input,
+  textarea,
+  button {
+    max-width: 100%;
+  }
 }
 
 h1,

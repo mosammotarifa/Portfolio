@@ -40,7 +40,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-3 z-50 mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-      <div className="flex h-15 items-center justify-between rounded-2xl border border-border bg-surface/85 px-4 shadow-lg shadow-black/10 backdrop-blur-xl sm:px-5">
+      <div className="flex h-15 items-center justify-between gap-2 rounded-2xl border border-border bg-surface/85 px-3 shadow-lg shadow-black/10 backdrop-blur-xl sm:px-5">
         <a
           href="#top"
           className="group inline-flex items-center gap-2.5 text-base font-bold tracking-tight text-foreground"
@@ -48,7 +48,7 @@ export function Navbar() {
           <span className="relative flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-accent via-accent to-accent-secondary font-mono text-xs font-bold text-slate-950 shadow-sm transition-transform group-hover:scale-105">
             MA
           </span>
-          <span className="font-heading tracking-tight">
+          <span className="hidden min-[360px]:inline font-heading tracking-tight">
             {profileData.shortName}
           </span>
         </a>

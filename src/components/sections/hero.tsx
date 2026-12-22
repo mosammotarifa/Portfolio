@@ -26,14 +26,14 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-border/70 pb-20 pt-14 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-24"
+      className="relative overflow-hidden border-b border-border/70 pb-16 pt-12 sm:pb-24 sm:pt-20 lg:pb-28 lg:pt-24"
     >
-      <div className="mx-auto grid max-w-6xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-[1.18fr_0.82fr] lg:gap-16 lg:px-8">
+      <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:gap-14 sm:px-6 lg:grid-cols-[1.18fr_0.82fr] lg:gap-16 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 22 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-          className="space-y-7"
+          className="min-w-0 space-y-6 sm:space-y-7"
         >
           <div className="flex flex-wrap items-center gap-3">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-500 dark:text-emerald-300">
@@ -51,13 +51,13 @@ export function HeroSection() {
           </div>
 
           <div className="space-y-4">
-            <p className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.2em] text-accent sm:text-sm">
+            <p className="flex items-start gap-2 font-mono text-xs font-semibold uppercase leading-relaxed tracking-[0.12em] text-accent sm:text-sm sm:tracking-[0.2em]">
               <Terminal className="h-4 w-4" />
-              <span>
+              <span className="min-w-0">
                 {profileData.name} · {profileData.role}
               </span>
             </p>
-            <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-[3.55rem] lg:leading-[1.08]">
+            <h1 className="text-[2.25rem] leading-[1.08] font-bold tracking-tight text-foreground sm:text-5xl lg:text-[3.55rem] lg:leading-[1.08]">
               Crafting{" "}
               <span className="bg-gradient-to-r from-accent via-sky-400 to-accent-secondary bg-clip-text text-transparent">
                 full-stack web apps
@@ -100,11 +100,11 @@ export function HeroSection() {
             </div>
           </div>
 
-          <div className="grid max-w-xl grid-cols-3 gap-3 pt-3">
+          <div className="grid max-w-xl grid-cols-3 gap-2 pt-3 sm:gap-3">
             {highlights.map((item) => (
               <div
                 key={item.label}
-                className="rounded-2xl border border-border bg-surface/80 px-4 py-3 backdrop-blur-md"
+                className="min-w-0 rounded-xl border border-border bg-surface/80 px-2 py-3 backdrop-blur-md sm:rounded-2xl sm:px-4"
               >
                 <p className="font-heading text-lg font-bold text-foreground sm:text-xl">
                   {item.value}
