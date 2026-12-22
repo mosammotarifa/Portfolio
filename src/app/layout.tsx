@@ -31,10 +31,10 @@ export const metadata: Metadata = {
   ),
   title: `${profileData.name} | ${profileData.role}`,
   description:
-    "Personal developer portfolio of Mosammot Arifa, a Junior Full-Stack Developer specializing in Next.js, React, TypeScript, Tailwind CSS, Node.js, Express.js, and MongoDB.",
+    "Personal developer portfolio of Mosammot Arifa, a Web Developer specializing in Next.js, React, TypeScript, Tailwind CSS, Node.js, Express.js, and MongoDB.",
   keywords: [
     "Mosammot Arifa",
-    "Junior Full-Stack Developer",
+    "Web Developer",
     "Next.js Portfolio",
     "React Developer",
     "TypeScript",

@@ -11,11 +11,12 @@ import {
   MapPin,
   Terminal,
 } from "lucide-react";
-import { GitHubIcon } from "@/components/ui/brand-icons";
+import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
 import { profileData } from "@/data/profile";
 
 export function HeroSection() {
   const github = profileData.socials.find((s) => s.name === "GitHub");
+  const linkedIn = profileData.socials.find((s) => s.name === "LinkedIn");
 
   const highlights = [
     { value: "5+", label: "Full-Stack Platforms" },
@@ -101,6 +102,17 @@ return (
               className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-surface text-muted-foreground backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
             >
               <GitHubIcon className="h-4 w-4" />
+            </a>
+          ) : null}
+          {linkedIn ? (
+            <a
+              href={linkedIn.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-surface text-muted-foreground backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-accent/60 hover:text-accent"
+            >
+              <LinkedInIcon className="h-4 w-4" />
             </a>
           ) : null}
         </div>

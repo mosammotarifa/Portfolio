@@ -3,14 +3,14 @@ import type { ProfileData } from "@/types";
 export const profileData: ProfileData = {
   name: "Mosammot Arifa",
   shortName: "Arifa.",
-  role: "Junior Full-Stack Developer",
+  role: "Web Developer",
   headline:
-    "Crafting clean, responsive web applications from database to interface.",
+    "Aspiring Full-Stack Web Developer seeking an internship or entry-level opportunity in Bangladesh.",
   heroStatement:
-    "I build full-stack products with Next.js, TypeScript, Node.js, and MongoDB—turning real-world ideas like recruitment portals, multi-vendor stores, and booking platforms into fast, accessible experiences.",
-  availability: "Open to Internships & Junior Full-Stack Roles",
+    "Motivated and enthusiastic aspiring Full-Stack Web Developer skilled in JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB. Experienced in building full-stack projects with REST APIs, authentication, database integration, and responsive user interfaces.",
+  availability: "Open to Internships & Entry-Level Roles",
   location: "Mirpur, Dhaka, Bangladesh",
-  email: "mosammotarifa2@gmail.com",
+  email: "mosammotarifa@gmail.com",
   phone: "+8801626049731",
   avatar: "/images/profile.jpg",
   resumeUrl: "/resume/Mosammot-Arifa-Resume.pdf",
@@ -18,11 +18,11 @@ export const profileData: ProfileData = {
   languages: ["Bangla — Native", "English — Working Proficiency"],
   about: {
     intro:
-      "Hello! I'm Mosammot Arifa, a Junior Full-Stack Developer passionate about building practical, user-centered web applications. I enjoy working across the entire stack—from crafting crisp Tailwind CSS layouts in React and Next.js to designing reliable REST APIs and MongoDB schemas.",
+      "I'm Mosammot Arifa, an aspiring Full-Stack Web Developer skilled in JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB.",
     journey:
-      "Through hands-on projects spanning recruitment, multi-vendor e-commerce, food ordering, online learning, and booking management, I've focused on writing maintainable TypeScript, implementing secure authentication flows, and integrating payment and third-party APIs.",
+      "I have experience building full-stack projects with REST APIs, authentication, database integration, and responsive user interfaces.",
     objectives:
-      "I am currently seeking a Junior Full-Stack Developer or Web Developer internship where I can contribute to production codebases, collaborate with experienced engineers, and keep sharpening my system design and frontend craft.",
+      "I am seeking an internship or entry-level opportunity in Bangladesh where I can learn from experienced developers, improve my technical skills, and contribute to real-world projects as part of a development team.",
     interests: [
       "Full-Stack Web Architecture",
       "Type-Safe UI Engineering",
@@ -38,9 +38,14 @@ export const profileData: ProfileData = {
       handle: "@mosammotarifa",
     },
     {
+      name: "LinkedIn",
+      href: "https://www.linkedin.com/in/mosammot-arifa-9a6b46457/",
+      handle: "mosammot-arifa",
+    },
+    {
       name: "Email",
-      href: "mailto:mosammotarifa2@gmail.com",
-      handle: "mosammotarifa2@gmail.com",
+      href: "mailto:mosammotarifa@gmail.com",
+      handle: "mosammotarifa@gmail.com",
     },
   ],
   experience: [
@@ -80,12 +85,8 @@ export const profileData: ProfileData = {
       period: "Jan 2026 – Present",
       status: "Currently Studying",
       description:
-        "Focusing on software engineering, web technologies, database management systems, and data structures alongside full-stack project development.",
-      highlights: [
-        "Object-Oriented Programming & Data Structures",
-        "Database Management Systems & Web Engineering",
-        "Full-Stack Capstone & Team Projects",
-      ],
+        "Currently studying for a Bachelor of Science in Computer Science and Engineering.",
+      highlights: ["Status: Currently Studying", "CGPA: Currently Studying"],
     },
     {
       id: "hsc",
@@ -94,7 +95,7 @@ export const profileData: ProfileData = {
       period: "Jan 2022 – Dec 2024",
       status: "Completed · GPA: 4.75 / 5.00",
       description:
-        "Built a strong analytical foundation in mathematics, physics, and information & communication technology.",
+        "Completed the Science group Higher Secondary School Certificate.",
       highlights: ["GPA: 4.75 / 5.00", "Board: Dhaka"],
     },
     {
@@ -104,7 +105,7 @@ export const profileData: ProfileData = {
       period: "Jan 2022 – Dec 2022",
       status: "Completed · GPA: 5.00 / 5.00",
       description:
-        "Completed secondary education in the Science group with distinction.",
+        "Completed the Science group Secondary School Certificate.",
       highlights: ["GPA: 5.00 / 5.00", "Board: Dhaka"],
     },
   ],

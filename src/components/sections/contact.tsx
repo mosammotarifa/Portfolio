@@ -10,7 +10,7 @@ import {
   Phone,
   Send,
 } from "lucide-react";
-import { GitHubIcon } from "@/components/ui/brand-icons";
+import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
 import { profileData } from "@/data/profile";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -31,6 +31,7 @@ const initialForm: FormState = {
 
 const socialIcons = {
   GitHub: GitHubIcon,
+  LinkedIn: LinkedInIcon,
   Email: Mail,
 } as const;
 
@@ -82,7 +83,7 @@ return (
         <SectionHeading
           eyebrow="05 / Contact"
           title="Let's build something together"
-          description="Reach out for Junior Full-Stack Developer internships, collaborative projects, or recruiter inquiries."
+          description="Reach out for web developer internships, entry-level roles, collaborative projects, or recruiter inquiries."
         />
       </Reveal>
 

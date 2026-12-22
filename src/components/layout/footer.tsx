@@ -1,10 +1,11 @@
 import { ArrowUp, Download, Mail } from "lucide-react";
-import { GitHubIcon } from "@/components/ui/brand-icons";
+import { GitHubIcon, LinkedInIcon } from "@/components/ui/brand-icons";
 import { navigationItems } from "@/data/navigation";
 import { profileData } from "@/data/profile";
 
 const socialIcons = {
   GitHub: GitHubIcon,
+  LinkedIn: LinkedInIcon,
   Email: Mail,
 } as const;
 
@@ -20,10 +21,10 @@ export function Footer() {
               Open to Opportunities
             </p>
             <h2 className="text-xl font-bold text-foreground sm:text-2xl">
-              Looking for a Junior Full-Stack Developer?
+              Looking for a Web Developer?
             </h2>
             <p className="text-sm text-muted-foreground">
-              Available for web development internships and full-stack roles.
+              Available for web development internships and entry-level roles.
             </p>
           </div>
 

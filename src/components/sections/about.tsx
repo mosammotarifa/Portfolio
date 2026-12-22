@@ -38,7 +38,7 @@ export function AboutSection() {
         <SectionHeading
           eyebrow="01 / About Me"
           title="Building practical web products with clarity and care"
-          description="A look at my background, development interests, and what drives my work as a Junior Full-Stack Developer."
+          description="A look at my background, development interests, and goals as an aspiring Full-Stack Web Developer."
         />
       </Reveal>
 

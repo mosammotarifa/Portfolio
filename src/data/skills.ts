@@ -7,8 +7,8 @@ export const skillCategories: SkillCategory[] = [
     description:
       "Building accessible, responsive interfaces with modern React and type-safe component patterns.",
     skills: [
-      "HTML",
-      "CSS",
+      "HTML5",
+      "CSS3",
       "JavaScript",
       "TypeScript",
       "React",
@@ -46,6 +46,8 @@ export const skillCategories: SkillCategory[] = [
       "Authentication",
       "API Integration",
       "Payment Gateway Integration",
+      "Cloudinary",
+      "Stripe",
     ],
   },
 ];
