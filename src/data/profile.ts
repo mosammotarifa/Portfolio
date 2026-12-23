@@ -3,9 +3,9 @@ import type { ProfileData } from "@/types";
 export const profileData: ProfileData = {
   name: "Mosammot Arifa",
   shortName: "Arifa.",
-  role: "Web Developer",
+  role: "Junior Web Developer",
   headline:
-    "Aspiring Full-Stack Web Developer seeking an internship or entry-level opportunity in Bangladesh.",
+    "Junior Web Developer seeking an internship or junior role in Bangladesh.",
   heroStatement:
     "Motivated and enthusiastic aspiring Full-Stack Web Developer skilled in JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB. Experienced in building full-stack projects with REST APIs, authentication, database integration, and responsive user interfaces.",
   availability: "Open to Internships & Entry-Level Roles",
@@ -13,8 +13,8 @@ export const profileData: ProfileData = {
   email: "mosammotarifa@gmail.com",
   phone: "+8801626049731",
   avatar: "/images/profile.jpg",
-  resumeUrl: "/resume/Mosammot-Arifa-Resume.pdf",
-  resumeFileName: "Mosammot-Arifa-Resume.pdf",
+  resumeUrl: "/resume/Mosammot-Arifa-CV-with-photo.pdf",
+  resumeFileName: "Mosammot-Arifa-CV-with-photo.pdf",
   languages: ["Bangla — Native", "English — Working Proficiency"],
   about: {
     intro:
@@ -82,7 +82,7 @@ export const profileData: ProfileData = {
       id: "bachelor",
       degree: "Bachelor of Science in Computer Science & Engineering (CSE)",
       institution: "International Standard University, Mohakhali",
-      period: "Jan 2026 – Present",
+      period: "2026 – Present",
       status: "Currently Studying",
       description:
         "Currently studying for a Bachelor of Science in Computer Science and Engineering.",
@@ -92,7 +92,7 @@ export const profileData: ProfileData = {
       id: "hsc",
       degree: "Higher Secondary School Certificate (HSC) — Science",
       institution: "Vashantek Government College, Dhaka",
-      period: "Jan 2022 – Dec 2024",
+      period: "2024",
       status: "Completed · GPA: 4.75 / 5.00",
       description:
         "Completed the Science group Higher Secondary School Certificate.",
@@ -102,7 +102,7 @@ export const profileData: ProfileData = {
       id: "ssc",
       degree: "Secondary School Certificate (SSC) — Science",
       institution: "Dakshin Kafrul Model High School, Dhaka",
-      period: "Jan 2022 – Dec 2022",
+      period: "2022",
       status: "Completed · GPA: 5.00 / 5.00",
       description:
         "Completed the Science group Secondary School Certificate.",

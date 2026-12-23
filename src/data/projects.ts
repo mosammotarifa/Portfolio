@@ -132,7 +132,7 @@ export const featuredProjects: Project[] = [
       "Transparent service packages and quick vehicle time-slot reservation",
       "Secure online checkout and verified booking confirmation via Stripe",
     ],
-    liveUrl: "https://carwash-client-58s1.onrender.com",
+    liveUrl: "https://carwash-client-tau.vercel.app",
     githubFrontendUrl: "https://github.com/mosammotarifa/carwash-client",
     githubBackendUrl: "https://github.com/mosammotarifa/carwash-server",
     status: "Completed",
