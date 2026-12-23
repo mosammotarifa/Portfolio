@@ -28,33 +28,7 @@ export const featuredProjects: Project[] = [
     githubBackendUrl: "https://github.com/mosammotarifa/jobhub-backend",
     status: "Featured",
   },
-  {
-    id: "shopforyou",
-    title: "ShopForYou",
-    subtitle: "Multi-Vendor E-commerce Platform",
-    description:
-      "A scalable multi-vendor storefront supporting independent seller shops, cart and checkout orchestration, and integrated online payment processing.",
-    image: "/projects/shopforyou.png",
-    imageAlt: "ShopForYou multi-vendor e-commerce home page screenshot",
-    technologies: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Express.js",
-      "MongoDB",
-      "Payment Gateway",
-    ],
-    features: [
-      "Vendor onboarding with dedicated store and inventory management",
-      "Persistent shopping cart, order breakdown, and payment gateway flow",
-      "Admin moderation dashboard for products, vendors, and orders",
-    ],
-    liveUrl: "https://shopforyou-frontend.onrender.com",
-    githubFrontendUrl: "https://github.com/mosammotarifa/shopforyou-frontend",
-    githubBackendUrl: "https://github.com/mosammotarifa/shopforyou-backend",
-    status: "Featured",
-  },
+
   {
     id: "pizzahub",
     title: "PizzaHub",
@@ -83,33 +57,7 @@ export const featuredProjects: Project[] = [
     githubBackendUrl: "https://github.com/mosammotarifa/pizzahub-backend",
     status: "Completed",
   },
-  {
-    id: "learning-platform",
-    title: "Learning Platform",
-    subtitle: "Online Course Marketplace",
-    description:
-      "A modern e-learning marketplace where instructors publish structured video courses and students track lesson progress, enrollments, and milestones.",
-    image: "/projects/learning-platform.png",
-    imageAlt: "LearnHub online course marketplace home page screenshot",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Authentication",
-    ],
-    features: [
-      "Course catalog with curriculum previews and category discovery",
-      "Instructor studio for organizing modules, lessons, and resources",
-      "Student enrollment dashboard with lesson completion tracking",
-    ],
-    liveUrl: "https://learnhub-frontend-y206.onrender.com",
-    githubFrontendUrl: "https://github.com/mosammotarifa/learnhub-frontend",
-    githubBackendUrl: "https://github.com/mosammotarifa/learnhub-Backend",
-    status: "Completed",
-  },
+
   {
     id: "car-wash-platform",
     title: "Car Wash Platform",
