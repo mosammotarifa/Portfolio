@@ -10,7 +10,7 @@ export const profileData: ProfileData = {
     "Motivated and enthusiastic aspiring Full-Stack Web Developer skilled in JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and MongoDB. Experienced in building full-stack projects with REST APIs, authentication, database integration, and responsive user interfaces.",
   availability: "Open to Internships & Entry-Level Roles",
   location: "Mirpur, Dhaka, Bangladesh",
-  email: "mosammotarifa@gmail.com",
+  email: "mosammotarifa2@gmail.com",
   phone: "+8801626049731",
   avatar: "/images/profile.jpg",
   resumeUrl: "/resume/Mosammot-Arifa-CV-with-photo.pdf",
@@ -44,8 +44,8 @@ export const profileData: ProfileData = {
     },
     {
       name: "Email",
-      href: "mailto:mosammotarifa@gmail.com",
-      handle: "mosammotarifa@gmail.com",
+      href: "mailto:mosammotarifa2@gmail.com",
+      handle: "mosammotarifa2@gmail.com",
     },
   ],
   experience: [
