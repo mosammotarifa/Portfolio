@@ -23,7 +23,7 @@ export const featuredProjects: Project[] = [
       "Multi-criteria job search, category filtering, and saved listings",
       "Application status pipeline with resume submission tracking",
     ],
-    liveUrl: "https://jobhub-frontend-1jf8.onrender.com",
+    liveUrl: "https://jobhub-frontend-lovat.vercel.app",
     githubFrontendUrl: "https://github.com/mosammotarifa/jobhub-frontend",
     githubBackendUrl: "https://github.com/mosammotarifa/jobhub-backend",
     status: "Featured",
