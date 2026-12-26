@@ -52,7 +52,7 @@ export const featuredProjects: Project[] = [
       "Flexible Delivery or Pickup with Stripe and Cash on Delivery checkout",
       "Live order tracking from oven prep to doorstep plus partner kitchen portal",
     ],
-    liveUrl: "https://pizzahub-frontend-vr6v.onrender.com",
+    liveUrl: "https://pizzahub-frontend-lovat.vercel.app/",
     githubFrontendUrl: "https://github.com/mosammotarifa/pizzahub-frontend",
     githubBackendUrl: "https://github.com/mosammotarifa/pizzahub-backend",
     status: "Completed",
